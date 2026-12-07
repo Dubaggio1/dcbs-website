@@ -62,20 +62,6 @@ Het goede nieuws: aan nieuwe casussen voor de volgende update van dit overzicht 
 
 Meer weten over het inrichten van leveranciersrisicomanagement, of wil je je verwerkersovereenkomsten en datalekprocedure laten toetsen? Stuur me een bericht.
 
-## LinkedIn-post
-
-HEMA, Odido, Albert Heijn, Transavia, Turnitin, Intersolve, Veilig Thuis Zuid-Limburg. De afgelopen twee maanden passeerde bijna dagelijks een nieuwe hack of een nieuw datalek.
-
-Wie de incidenten naast elkaar legt, ziet een duidelijk patroon: in de meeste gevallen ging het niet mis bij de organisatie zelf, maar bij een leverancier. Een reviewdienst, een cadeaukaartplatform, een plagiaatscanner, een marketingplatform of een formulierapplicatie. De gevolgen zijn er echter niet minder om, van een omzetverlies van € 200 tot 250 miljoen tot een massaclaim van minimaal € 500 per gedupeerde.
-
-In mijn nieuwe long read zet ik de incidenten op een rij en leg ik uit wat de AVG, de Cyberbeveiligingswet (NIS2) en DORA van je vragen als het in de keten misgaat. Tevens geef ik vijf vragen mee om je eigen leveranciersdossier tegen het licht te houden.
-
-'Het lag aan onze leverancier' blijkt in elk geval geen verdediging. Juridisch niet, en commercieel al helemaal niet.
-
-Lees het hele artikel op dcbs.nl: [link naar artikel]
-
-#datalek #cybersecurity #NIS2 #Cyberbeveiligingswet #AVG #privacy #leveranciersrisico #TPRM #DORA
-
 ## Bronnen
 
 - [HEMA en HORNBACH via Bazaarvoice (RTV Focus Zwolle)](https://www.rtvfocuszwolle.nl/datalek-hema-hornbach-hack-klantgegevens/)
